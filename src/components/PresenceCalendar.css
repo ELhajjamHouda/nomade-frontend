@@ -1,0 +1,132 @@
+.presence-calendar-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+  padding: 16px;
+}
+
+.presence-calendar-modal {
+  background: white;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 420px;
+  padding: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+.presence-calendar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.calendar-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.calendar-subtitle {
+  color: #6b7280;
+  font-size: 0.95rem;
+  text-transform: capitalize;
+}
+
+.calendar-close {
+  background: transparent;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #6b7280;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.calendar-day-name {
+  text-align: center;
+  font-weight: 700;
+  color: #6b7280;
+  font-size: 0.85rem;
+}
+
+.calendar-cell {
+  height: 42px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  color: #111827;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+}
+
+.calendar-cell.present {
+  background: #dcfce7;
+  border-color: #86efac;
+  color: #065f46;
+}
+
+.calendar-cell.absent {
+  background: #fee2e2;
+  border-color: #fca5a5;
+  color: #991b1b;
+}
+
+.calendar-cell.none {
+  background: #f9fafb;
+  border-color: #e5e7eb;
+  color: #6b7280;
+}
+
+.calendar-cell.future {
+  background: #ffffff;
+  border-color: #e5e7eb;
+  color: #9ca3af;
+}
+
+.calendar-cell.today {
+  background: #ecfeff;
+  border-color: #67e8f9;
+  color: #0f172a;
+}
+
+.calendar-legend {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.85rem;
+  color: #4b5563;
+  margin: 8px 0;
+}
+
+.legend-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 4px;
+}
+
+.legend-dot.present {
+  background: #22c55e;
+}
+
+.legend-dot.absent {
+  background: #ef4444;
+}
+
+.legend-dot.none {
+  background: #d1d5db;
+}
+
