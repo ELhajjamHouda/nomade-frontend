@@ -17,32 +17,55 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 5px;
+  justify-content: center;
+  gap: 4px;
   text-decoration: none;
   color: #9ca3af;
-  padding: 6px 15px;
-  border-radius: 12px;
-  transition: all 0.3s;
-  flex: 1;
-  max-width: 120px;
+  padding: 4px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  position: relative;
 }
 
 .nav-item:hover {
-  background: #f5f7fa;
+  transform: translateY(-2px);
 }
 
 .nav-item.active {
   color: #667eea;
-  background: #f0f4ff;
 }
 
 .nav-icon {
-  font-size: 1.2rem;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f3f4f6;
+  color: #6b7280;
+  font-size: 1rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+  transition: all 0.25s ease;
+}
+
+.nav-item:hover .nav-icon {
+  background: #e5e7eb;
+  transform: scale(1.05);
+}
+
+.nav-item.active .nav-icon {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+  transform: scale(1.1);
 }
 
 .nav-label {
-  font-size: 0.75rem;
+  font-size: 0.65rem;
   font-weight: 600;
+  margin-top: 2px;
+  white-space: nowrap;
 }
 
 /* Responsive - Desktop */
@@ -53,38 +76,45 @@
     right: 0;
     transform: none;
     border-radius: 0;
-    padding: 12px 0;
+    padding: 10px 20px;
+    gap: 8px;
   }
 
   .nav-item {
-    padding: 8px 20px;
-    max-width: 200px;
+    padding: 6px;
+    gap: 5px;
   }
 
   .nav-icon {
-    font-size: 1.3rem;
+    width: 40px;
+    height: 40px;
+    font-size: 1.1rem;
   }
 
   .nav-label {
-    font-size: 0.85rem;
+    font-size: 0.7rem;
   }
 }
 
 /* Responsive - Mobile */
 @media (max-width: 768px) {
   .bottom-nav {
-    padding: 10px 0;
+    padding: 6px 8px;
+    gap: 4px;
   }
 
   .nav-item {
-    padding: 6px 12px;
+    padding: 3px;
+    gap: 3px;
   }
 
   .nav-icon {
-    font-size: 1.1rem;
+    width: 32px;
+    height: 32px;
+    font-size: 0.9rem;
   }
 
   .nav-label {
-    font-size: 0.7rem;
+    font-size: 0.6rem;
   }
 }
